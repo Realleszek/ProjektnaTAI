@@ -1,6 +1,6 @@
 # ProjektnaTAI
 
-Założenia projektu
+Założenia projektu: 
 Uczeń może zapisywać zadania domowe, sprawdziany i projekty.
 Każdy wpis ma tytuł, przedmiot, rodzaj, termin i priorytet; notatka jest opcjonalna.
 Wpisy można oznaczać jako zrobione, cofać ten status, usuwać, wyszukiwać i filtrować.
