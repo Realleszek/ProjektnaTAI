@@ -59,5 +59,36 @@
               <label for="task-title">Co masz do zrobienia?</label>
               <input id="task-title" name="title" type="text" maxlength="80" placeholder="Np. Powtórzyć dział z biologii" required>
             </div>   
+          <div class="field-row">
+            <div class="field">
+              <label for="task-subject">Przedmiot</label>
+              <select id="task-subject" name="subject" required>
+                <option value="">Wczytywanie przedmiotów...</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="task-type">Rodzaj</label>
+              <select id="task-type" name="type">
+                <option value="Zadanie domowe">Zadanie domowe</option>
+                <option value="Sprawdzian">Sprawdzian</option>
+                <option value="Projekt">Projekt</option>
+                <option value="Inne">Inne</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="task-date">Termin</label>
+              <input id="task-date" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="task-priority">Priorytet</label>
+              <select id="task-priority" name="priority">
+                <option value="Normalny">Normalny</option>
+                <option value="Wysoki">Wysoki</option>
+                <option value="Niski">Niski</option>
+              </select>
+            </div>
+          </div>
 
   </body>
