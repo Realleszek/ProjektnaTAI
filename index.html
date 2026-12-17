@@ -18,4 +18,46 @@
     </header>
     <main id="start" class="page">
       <section class="welcome">
+        <div>
+          <p class="eyebrow">CENTRUM ORGANIZACJI UCZNIA</p>
+          <h1>Spokojniej ogarnij szkołę.</h1>
+          <p class="welcome-text">Zapisuj zadania i sprawdziany, pinuj terminów i odhaczaj zrobione rzeczy.</p>
+        </div>
+        <div class="today-box">
+          <span class="today-label">Dzisiaj</span>
+          <strong id="today-date">-</strong>
+        </div>
+      </section>
+      <section class="stats" aria-label="Podsumowanie obowiązków">
+        <article class="stat-card stat-orange">
+          <span class="stat-label"Do zrobienia</span>
+                <strong id="open-count">0</strong>
+                <span class="stat-caption">jeszcze czekają</span>
+            </article>
+            <article class="stat-card stat-green">
+                <span class="stat-label">Na dziś</span>
+                <strong id="today-count">0</strong>
+                <span class="stat-caption">mają dzisiejszy termin</span>
+            </article>
+            <article class="stat-card stat-purple">
+                <span class="stat-label">Zrobione</span>
+                <strong id="done-count">0</strong>
+                <span class="stat-caption">możesz być z siebie dumny</span>
+            </article>
+        </section>
+      <div class="content-grid">
+        <section class="panel form-panel" aria-labelledby="form-heading">
+          <div class="panel-heading">
+          <div>
+            <p class="eyebrow">ZAPLANUJ</p>
+            <h2 id="form-heading">Dodaj obowiązek</h2>
+          </div>
+            <span class="heading-icon" aria-hidden="true">+</span>
+          </div>
+          <form id="task-form" novalidate>
+            <div class="field">
+              <label for="task-title">Co masz do zrobienia?</label>
+              <input id="task-title" name="title" type="text" maxlength="80" placeholder="Np. Powtórzyć dział z biologii" required>
+            </div>   
+
   </body>
