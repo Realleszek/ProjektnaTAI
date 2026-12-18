@@ -8,4 +8,12 @@ const taskSubject = document.querySelector("#task-subject");
 const taskType = document.querySelector("#task-type");
 const taskDate = document.querySelector("#task-date");
 const taskPriority = document.querySelector("#task-priority");
+const taskNote = document.querySelector("#task-note");
+const formMessage = document.querySelector("#form-message");
+const taskList = document.querySelector("#task-list");
+const emptyMessage = document.querySelector("#empty-message");
+const searchInput = document.querySelector("#search-input");
+const statusFilter = document.querySelector("#status-filter");
+const visibleCount = document.querySelector("#visible-count");
+const saveStatus = document.querySelector("#save-status");
 
