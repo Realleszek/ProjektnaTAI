@@ -1,1 +1,11 @@
+const storageKey = "centrum-organizacji-ucznia-zadania";
+let tasks = [];
+let subjects = [];
+
+const taskForm = document.querySelector("#task-form");
+const taskTitle = document.querySelector("#task-title");
+const taskSubject = document.querySelector("#task-subject");
+const taskType = document.querySelector("#task-type");
+const taskDate = document.querySelector("#task-date");
+const taskPriority = document.querySelector("#task-priority");
 
