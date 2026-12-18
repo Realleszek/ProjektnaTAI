@@ -90,5 +90,51 @@
               </select>
             </div>
           </div>
+            <div class="field">
+              <label for="task-note">Notatka<span class="optional">(opcjonalne)</span></label>
+              <textarea id="task-note" name="note" rows="3" maxlength="180" placeholder="Dodatkowe informacje..."></textarea>
+            </div>
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            <button class="button button-primary submit-button" type="submit">Dodaj do planu <span aria-hidden="true">→</span></button>
+          </form>
+        </section>
+        <section class="panel list-panel" aria-labelledby="list-heading">
+          <div class="panel-heading list-heading">
+            <div>
+              <p class="eyebrow">TWÓJ PLAN</p>
+              <h2 id="list-heading">Obowiązki</h2>
+            </div>
+            <span id="visible-count" class="visible-count">0 pozycji</span>
+          </div>
+          <div class="filters">
+            <label class="search-box" for="search-input">
+              <span aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" placeholder="Szukaj obowiązku…">
+                    </label>
+                    <label class="filter-select" for="status-filter">
+                        <span class="visually-hidden">Filtruj obowiązki</span>
+                        <select id="status-filter">
+                            <option value="all">Wszystkie</option>
+                            <option value="open">Do zrobienia</option>
+                            <option value="done">Zrobione</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div id="task-list" class="task-list" aria-live="polite"></div>
+                <p id="empty-message" class="empty-message">Nie masz jeszcze obowiązków. Dodaj pierwszy z formularza.</p>
+            </section>
+        </div>
+
+        <footer class="footer">
+            <span>Małe kroki też prowadzą do celu.</span>
+            <span id="save-status">Dane zapisują się w tej przeglądarce</span>
+        </footer>
+    </main>
+</body>
+</html>
+
+  
+          </div>
 
   </body>
